@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agência Criativa Web</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <img src="img/IMG1.png" alt="Logo Agência Criativa Web">
+      <h1>Agência Criativa Web</h1>
+    </div>
+    <nav>
+      <ul class="menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#sobre">Sobre Nós</a></li>
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#depoimentos">Depoimentos</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+      <button class="menu-toggle">☰</button>
+    </nav>
+  </header>
+
+  <section id="home" class="banner">
+    <picture>
+      <source srcset="img/IMG2.jpg" media="(min-width: 768px)">
+      <img src="img/IMG2.jpeg" alt="Banner Agência" class="img-responsiva">
+    </picture>
+    <div class="banner-texto">
+      <h2>Transformamos ideias em experiências digitais</h2>
+      <p>Design moderno, soluções criativas e resultados que impressionam.</p>
+    </div>
+  </section>
+
+  <section id="sobre">
+    <h2>Sobre Nós</h2>
+    <p>
+      Somos uma agência digital focada em criar experiências visuais que
+      fortalecem marcas e conectam pessoas. Valorizamos criatividade,
+      inovação e compromisso com resultados.
+    </p>
+  </section>
+
+  <section id="servicos">
+    <h2>Nossos Serviços</h2>
+    <div class="grid-servicos">
+      <div class="servico">🎨 Design Gráfico</div>
+      <div class="servico">💻 Desenvolvimento Web</div>
+      <div class="servico">✨ Branding</div>
+      <div class="servico">📱 Social Media</div>
+      <div class="servico">🛍️ E-commerce</div>
+      <div class="servico">🔍 SEO & Marketing Digital</div>
+    </div>
+  </section>
+
+  <section id="depoimentos">
+    <h2>O que nossos clientes dizem</h2>
+    <div class="depoimentos-container">
+      <blockquote>
+        "A Agência Criativa Web transformou a presença online da minha empresa."
+        <cite>- Maria Silva</cite>
+      </blockquote>
+      <blockquote>
+        "Profissionais criativos e comprometidos. Super recomendo!"
+        <cite>- João Pereira</cite>
+      </blockquote>
+    </div>
+  </section>
+
+  <section id="contato">
+    <h2>Entre em Contato</h2>
+    <p>Endereço: Rua Fictícia, 123 - Ipiaú, BA</p>
+    <p>Telefone: (73) 99999-9999</p>
+    <p>Email: contato@agenciacriativa.com</p>
+
+    <form>
+      <input type="text" name="nome" placeholder="Seu nome" required>
+      <input type="email" name="email" placeholder="Seu e-mail" required>
+      <textarea name="mensagem" placeholder="Sua mensagem" required></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Agência Criativa Web - Todos os direitos reservados</p>
+  </footer>
+</body>
+</html>
